@@ -1,0 +1,213 @@
+{
+  "agreement": {
+    "n_poses": 23814,
+    "pairs": {
+      "geometric vs algebraic": {
+        "max_abs_diff": 5.551115123125783e-16,
+        "mean_abs_diff": 1.7625452139238383e-16
+      },
+      "DH chain vs geometric": {
+        "max_abs_diff": 4.440892098500626e-16,
+        "mean_abs_diff": 1.865820569796328e-16
+      },
+      "DH chain vs algebraic": {
+        "max_abs_diff": 5.551115123125783e-16,
+        "mean_abs_diff": 2.0298230575980598e-16
+      }
+    },
+    "note": "largest absolute difference over the 4x4 pose matrices, positions in metres and rotation entries dimensionless"
+  },
+  "timing": {
+    "DH chain": {
+      "microseconds_per_call": 126.76776634999953
+    },
+    "geometric": {
+      "microseconds_per_call": 45.30114345000058
+    },
+    "algebraic": {
+      "microseconds_per_call": 32.0917555500003
+    }
+  },
+  "jacobian": {
+    "n_random_configurations": 500,
+    "max_abs_diff_vs_finite_difference": 2.3109048008507216e-10,
+    "mean_relative_diff": 1.0326896712975083e-10,
+    "velocity_rms_err_mm_s": 4.151692773065507,
+    "velocity_max_err_mm_s": 60.739850707647,
+    "logged_joint_vel_rms_diff_rad_s": 0.16679219759310696,
+    "per_demo": {
+      "demo_0": {
+        "rms_velocity_err_mm_s": 2.9382638651989463,
+        "max_velocity_err_mm_s": 22.627854229441958,
+        "mean_speed_mm_s": 71.15091093444983
+      },
+      "demo_1": {
+        "rms_velocity_err_mm_s": 5.317929482591809,
+        "max_velocity_err_mm_s": 60.739850707647,
+        "mean_speed_mm_s": 131.91081306841525
+      },
+      "demo_2": {
+        "rms_velocity_err_mm_s": 4.919928691743973,
+        "max_velocity_err_mm_s": 50.23786304050818,
+        "mean_speed_mm_s": 108.43448769085947
+      },
+      "demo_3": {
+        "rms_velocity_err_mm_s": 4.677849649350494,
+        "max_velocity_err_mm_s": 35.93356303827939,
+        "mean_speed_mm_s": 107.5790860099124
+      },
+      "demo_4": {
+        "rms_velocity_err_mm_s": 1.9364472505002972,
+        "max_velocity_err_mm_s": 9.512550234534384,
+        "mean_speed_mm_s": 198.55578605021003
+      },
+      "demo_5": {
+        "rms_velocity_err_mm_s": 2.384807879160324,
+        "max_velocity_err_mm_s": 13.194511300771728,
+        "mean_speed_mm_s": 167.6990237232153
+      },
+      "demo_6": {
+        "rms_velocity_err_mm_s": 6.546515371905494,
+        "max_velocity_err_mm_s": 50.7364532595811,
+        "mean_speed_mm_s": 195.96983223360363
+      },
+      "demo_7": {
+        "rms_velocity_err_mm_s": 3.7451477047990043,
+        "max_velocity_err_mm_s": 20.612661905683087,
+        "mean_speed_mm_s": 164.0700171637955
+      },
+      "demo_9": {
+        "rms_velocity_err_mm_s": 3.4475620229541764,
+        "max_velocity_err_mm_s": 26.197337987144945,
+        "mean_speed_mm_s": 188.51793376191588
+      },
+      "demo_10": {
+        "rms_velocity_err_mm_s": 3.5307166048079712,
+        "max_velocity_err_mm_s": 31.30220189974831,
+        "mean_speed_mm_s": 145.5423530263488
+      },
+      "demo_11": {
+        "rms_velocity_err_mm_s": 6.596017640377687,
+        "max_velocity_err_mm_s": 48.316194201095556,
+        "mean_speed_mm_s": 167.8223643832923
+      },
+      "demo_12": {
+        "rms_velocity_err_mm_s": 1.8626316351059027,
+        "max_velocity_err_mm_s": 11.030008389436762,
+        "mean_speed_mm_s": 193.8527840443505
+      },
+      "demo_13": {
+        "rms_velocity_err_mm_s": 2.2633786260121225,
+        "max_velocity_err_mm_s": 16.469851186791587,
+        "mean_speed_mm_s": 212.4632506168668
+      },
+      "demo_14": {
+        "rms_velocity_err_mm_s": 2.7870697790139194,
+        "max_velocity_err_mm_s": 17.41109479301487,
+        "mean_speed_mm_s": 160.1230259528131
+      }
+    }
+  },
+  "integration": {
+    "per_demo": {
+      "demo_0": {
+        "samples": 502,
+        "final_drift_mm": 0.16263545164624782,
+        "max_err_mm": 0.23402162867626958,
+        "rms_err_mm": 0.14663281076547352,
+        "path_length_m": 1.201128170642475
+      },
+      "demo_1": {
+        "samples": 286,
+        "final_drift_mm": 0.21568049836199182,
+        "max_err_mm": 0.3083759598454853,
+        "rms_err_mm": 0.2327090153772548,
+        "path_length_m": 1.2617946127400894
+      },
+      "demo_2": {
+        "samples": 356,
+        "final_drift_mm": 0.5198014795280016,
+        "max_err_mm": 0.5199095363062531,
+        "rms_err_mm": 0.26527264887980595,
+        "path_length_m": 1.2938760079017637
+      },
+      "demo_3": {
+        "samples": 371,
+        "final_drift_mm": 0.3983493774593198,
+        "max_err_mm": 0.4545890082468458,
+        "rms_err_mm": 0.3357753811649758,
+        "path_length_m": 1.3437583165921991
+      },
+      "demo_4": {
+        "samples": 179,
+        "final_drift_mm": 0.06334414210675267,
+        "max_err_mm": 0.08254913464333385,
+        "rms_err_mm": 0.05965019946152496,
+        "path_length_m": 1.1780931521972233
+      },
+      "demo_5": {
+        "samples": 282,
+        "final_drift_mm": 0.12642006789549612,
+        "max_err_mm": 0.12675447295806422,
+        "rms_err_mm": 0.08782779783136284,
+        "path_length_m": 1.5777204493501693
+      },
+      "demo_6": {
+        "samples": 187,
+        "final_drift_mm": 0.32822326711985006,
+        "max_err_mm": 0.3777483980570256,
+        "rms_err_mm": 0.18745539063132366,
+        "path_length_m": 1.2161377778899756
+      },
+      "demo_7": {
+        "samples": 238,
+        "final_drift_mm": 0.16748028239993887,
+        "max_err_mm": 0.26878836101483766,
+        "rms_err_mm": 0.16242993555419047,
+        "path_length_m": 1.3059194828067255
+      },
+      "demo_9": {
+        "samples": 221,
+        "final_drift_mm": 0.18622808331236948,
+        "max_err_mm": 0.18662624892362462,
+        "rms_err_mm": 0.11624187970588593,
+        "path_length_m": 1.386168805412551
+      },
+      "demo_10": {
+        "samples": 292,
+        "final_drift_mm": 0.12927023881179675,
+        "max_err_mm": 0.22175107365102542,
+        "rms_err_mm": 0.16923835293503459,
+        "path_length_m": 1.4183592349055296
+      },
+      "demo_11": {
+        "samples": 309,
+        "final_drift_mm": 0.2512353776944963,
+        "max_err_mm": 0.4232112917142116,
+        "rms_err_mm": 0.3039584692559993,
+        "path_length_m": 1.7431111848594052
+      },
+      "demo_12": {
+        "samples": 203,
+        "final_drift_mm": 0.05817924514710438,
+        "max_err_mm": 0.14768766092845542,
+        "rms_err_mm": 0.10302101680594217,
+        "path_length_m": 1.3081038799270814
+      },
+      "demo_13": {
+        "samples": 185,
+        "final_drift_mm": 0.07604424771017318,
+        "max_err_mm": 0.09568436968442492,
+        "rms_err_mm": 0.06887308629828912,
+        "path_length_m": 1.3064128443373153
+      },
+      "demo_14": {
+        "samples": 203,
+        "final_drift_mm": 0.1457411781882661,
+        "max_err_mm": 0.15392448364138048,
+        "rms_err_mm": 0.10219196451567908,
+        "path_length_m": 1.0819670566684862
+      }
+    }
+  }
+}

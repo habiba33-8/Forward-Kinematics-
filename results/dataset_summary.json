@@ -1,0 +1,239 @@
+{
+  "episode": {
+    "n_demos": 14,
+    "total_samples": 3814,
+    "min_len": 179,
+    "max_len": 502,
+    "mean_len": 272.42857142857144,
+    "sample_period_s": 0.03333333333333333,
+    "mean_duration_s": 9.08095238095238,
+    "lengths": {
+      "demo_0": 502,
+      "demo_1": 286,
+      "demo_2": 356,
+      "demo_3": 371,
+      "demo_4": 179,
+      "demo_5": 282,
+      "demo_6": 187,
+      "demo_7": 238,
+      "demo_9": 221,
+      "demo_10": 292,
+      "demo_11": 309,
+      "demo_12": 203,
+      "demo_13": 185,
+      "demo_14": 203
+    },
+    "eef_speed_mean_m_s": 0.14702013928603413,
+    "eef_speed_max_m_s": 0.8283582515574773,
+    "eef_min": [
+      0.3347,
+      -0.1349,
+      0.008
+    ],
+    "eef_max": [
+      0.6513,
+      0.2747,
+      0.3913
+    ],
+    "cube_min": [
+      0.3468,
+      -0.1224,
+      0.0109
+    ],
+    "cube_max": [
+      0.6569,
+      0.2873,
+      0.3692
+    ],
+    "box_min": [
+      0.6081,
+      0.1503,
+      0.055
+    ],
+    "box_max": [
+      0.6931,
+      0.2466,
+      0.1106
+    ]
+  },
+  "joints": {
+    "per_joint": [
+      {
+        "joint": "q1",
+        "min_rad": -1.1887027025222778,
+        "max_rad": 1.072792410850525,
+        "mean_rad": -0.0634925868969562,
+        "std_rad": 0.42046801370477965,
+        "range_rad": 2.2614951133728027,
+        "limit_lo_rad": -2.8973,
+        "limit_hi_rad": 2.8973,
+        "pct_of_range_used": 39.0276311285128,
+        "max_abs_vel_rad_s": 2.180610179901123,
+        "vel_limit_rad_s": 2.175,
+        "vel_limit_used_pct": 100.25793930579877
+      },
+      {
+        "joint": "q2",
+        "min_rad": -0.9699220657348633,
+        "max_rad": 0.7298159599304199,
+        "mean_rad": 0.07167033877020797,
+        "std_rad": 0.46108655095973095,
+        "range_rad": 1.6997380256652832,
+        "limit_lo_rad": -1.7628,
+        "limit_hi_rad": 1.7628,
+        "pct_of_range_used": 48.21131227777636,
+        "max_abs_vel_rad_s": 2.175283908843994,
+        "vel_limit_rad_s": 2.175,
+        "vel_limit_used_pct": 100.01305328018364
+      },
+      {
+        "joint": "q3",
+        "min_rad": -1.4017539024353027,
+        "max_rad": 1.5599758625030518,
+        "mean_rad": 0.1285405594100115,
+        "std_rad": 0.5924151295692291,
+        "range_rad": 2.9617297649383545,
+        "limit_lo_rad": -2.8973,
+        "limit_hi_rad": 2.8973,
+        "pct_of_range_used": 51.111893227114116,
+        "max_abs_vel_rad_s": 2.176529884338379,
+        "vel_limit_rad_s": 2.175,
+        "vel_limit_used_pct": 100.07033950981054
+      },
+      {
+        "joint": "q4",
+        "min_rad": -3.072202205657959,
+        "max_rad": -1.6726958751678467,
+        "mean_rad": -2.6859887621136442,
+        "std_rad": 0.25170215173149924,
+        "range_rad": 1.3995063304901123,
+        "limit_lo_rad": -3.0718,
+        "limit_hi_rad": 3.0718,
+        "pct_of_range_used": 22.779906414644707,
+        "max_abs_vel_rad_s": 1.855021595954895,
+        "vel_limit_rad_s": 2.175,
+        "vel_limit_used_pct": 85.28834923930553
+      },
+      {
+        "joint": "q5",
+        "min_rad": -1.1343932151794434,
+        "max_rad": 0.8799251914024353,
+        "mean_rad": -0.012157701890236025,
+        "std_rad": 0.42244051885778255,
+        "range_rad": 2.0143184065818787,
+        "limit_lo_rad": -2.8973,
+        "limit_hi_rad": 2.8973,
+        "pct_of_range_used": 34.76199231322056,
+        "max_abs_vel_rad_s": 2.610109329223633,
+        "vel_limit_rad_s": 2.61,
+        "vel_limit_used_pct": 100.00418885914303
+      },
+      {
+        "joint": "q6",
+        "min_rad": 2.092864513397217,
+        "max_rad": 3.757040500640869,
+        "mean_rad": 3.299143723311322,
+        "std_rad": 0.481738659245222,
+        "range_rad": 1.6641759872436523,
+        "limit_lo_rad": -0.0175,
+        "limit_hi_rad": 3.7525,
+        "pct_of_range_used": 44.14259913113136,
+        "max_abs_vel_rad_s": 2.553248643875122,
+        "vel_limit_rad_s": 2.61,
+        "vel_limit_used_pct": 97.82561853927672
+      },
+      {
+        "joint": "q7",
+        "min_rad": 0.10194146633148193,
+        "max_rad": 1.8301440477371216,
+        "mean_rad": 0.7970008327775622,
+        "std_rad": 0.3491516808207871,
+        "range_rad": 1.7282025814056396,
+        "limit_lo_rad": -2.8973,
+        "limit_hi_rad": 2.8973,
+        "pct_of_range_used": 29.824363742202046,
+        "max_abs_vel_rad_s": 3.0747995376586914,
+        "vel_limit_rad_s": 2.61,
+        "vel_limit_used_pct": 117.80841140454757
+      }
+    ],
+    "gripper": {
+      "gripper_min": 9.624173981137574e-05,
+      "gripper_max": 0.03999999910593033,
+      "gripper_closed_fraction": 0.2831672784478238,
+      "finger_symmetry_max_diff": 0.010567041113972664
+    }
+  },
+  "phases": {
+    "demo_0": {
+      "grasp_start": 384,
+      "release": 488,
+      "lift_done": 443
+    },
+    "demo_1": {
+      "grasp_start": 196,
+      "release": 274,
+      "lift_done": 219
+    },
+    "demo_2": {
+      "grasp_start": 259,
+      "release": 343,
+      "lift_done": 285
+    },
+    "demo_3": {
+      "grasp_start": 173,
+      "release": 360,
+      "lift_done": 294
+    },
+    "demo_4": {
+      "grasp_start": 82,
+      "release": 168,
+      "lift_done": 105
+    },
+    "demo_5": {
+      "grasp_start": 208,
+      "release": 270,
+      "lift_done": 227
+    },
+    "demo_6": {
+      "grasp_start": 104,
+      "release": 173,
+      "lift_done": 127
+    },
+    "demo_7": {
+      "grasp_start": 147,
+      "release": 227,
+      "lift_done": 168
+    },
+    "demo_9": {
+      "grasp_start": 138,
+      "release": 211,
+      "lift_done": 165
+    },
+    "demo_10": {
+      "grasp_start": 199,
+      "release": 284,
+      "lift_done": 219
+    },
+    "demo_11": {
+      "grasp_start": 224,
+      "release": 308,
+      "lift_done": 246
+    },
+    "demo_12": {
+      "grasp_start": 173,
+      "release": 191,
+      "lift_done": 145
+    },
+    "demo_13": {
+      "grasp_start": 97,
+      "release": 174,
+      "lift_done": 112
+    },
+    "demo_14": {
+      "grasp_start": 121,
+      "release": 190,
+      "lift_done": 138
+    }
+  }
+}
